@@ -37,7 +37,7 @@ Docker: `docker compose up --build` (not tested in the build environment).
 ## Roles
 Admin has full access. Volunteer can read and add data but cannot delete or shrink data (enforced on the server).
 
-## Documentation
+## Documentations
 See `docs/`. Diagrams are Mermaid and render on GitHub.
 
 ## Limitations
