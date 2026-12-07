@@ -42,4 +42,4 @@ See `docs/`. Diagrams are Mermaid and render on GitHub.
 
 ## Limitations
 JSON file storage (use a database for multi-user production), single shared password, weight/COCOMO/recovery figures are estimates.
-If `public/index.html` is opened without the server, the app falls back to browser localStorages.
+If `public/index.html` is opened without the server, the app falls back to browser localStorage.
