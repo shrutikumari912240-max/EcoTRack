@@ -1,0 +1,8 @@
+services:
+  ecotrack:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      ECOTRACK_PASSWORD: ${ECOTRACK_PASSWORD:-EcoTrack@123}
+    volumes:
+      - ./data:/app/data
